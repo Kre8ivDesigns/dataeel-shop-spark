@@ -127,14 +127,14 @@ const App = () => (
             <aside
               role="status"
               aria-label="RaceCard availability"
-              className="fixed inset-x-0 bottom-0 z-[60] border-t border-amber-400/50 bg-background py-4 pl-4 pr-24 text-foreground shadow-lg sm:pl-6"
+              className="fixed inset-x-0 bottom-0 z-[60] border-t-4 border-red-300 bg-red-700 py-4 pl-4 pr-24 text-white shadow-2xl sm:pl-6"
             >
               <div className="mx-auto max-w-5xl text-sm leading-relaxed">
-                <p className="font-semibold text-amber-300">RaceCards are currently unavailable</p>
+                <p className="text-base font-extrabold uppercase tracking-wide text-white sm:text-lg">RaceCards are currently unavailable</p>
                 <p>
                   Due to an issue with our data supply, we are currently unable to offer RaceCards.
                   We are exploring alternative data sources. Thank you for your patience.{" "}
-                  <a href="/contact" className="font-medium underline underline-offset-4 hover:text-primary">
+                  <a href="/contact" className="font-bold text-white underline underline-offset-4 hover:text-red-100">
                     Contact us with questions
                   </a>.
                 </p>
