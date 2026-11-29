@@ -31,7 +31,6 @@ import ProtectedRoute from "./components/ProtectedRoute";
 import { HomeSectionHashRedirect } from "./components/HomeSectionHashRedirect";
 import { DataeelAiAssistant } from "./components/DataeelAiAssistant";
 import { SiteAnalyticsTracker } from "./components/SiteAnalyticsTracker";
-import { NewVisitorRacecardOffer } from "./components/NewVisitorRacecardOffer";
 import { EditablePage } from "./pages/EditablePage";
 
 const AdminFinancials = lazy(() => import("./pages/AdminFinancials"));
@@ -125,7 +124,22 @@ const App = () => (
           <AuthProvider>
             <HomeSectionHashRedirect />
             <SiteAnalyticsTracker />
-            <NewVisitorRacecardOffer />
+            <aside
+              role="status"
+              aria-label="RaceCard availability"
+              className="fixed inset-x-0 bottom-0 z-[60] border-t border-amber-400/50 bg-background py-4 pl-4 pr-24 text-foreground shadow-lg sm:pl-6"
+            >
+              <div className="mx-auto max-w-5xl text-sm leading-relaxed">
+                <p className="font-semibold text-amber-300">RaceCards are currently unavailable</p>
+                <p>
+                  Due to an issue with our data supply, we are currently unable to offer RaceCards.
+                  We are exploring alternative data sources. Thank you for your patience.{" "}
+                  <a href="/contact" className="font-medium underline underline-offset-4 hover:text-primary">
+                    Contact us with questions
+                  </a>.
+                </p>
+              </div>
+            </aside>
             <Routes>
               <Route path="/" element={<EditablePage slug="home" fallback={<Index />} />} />
               <Route path="/pricing" element={<EditablePage slug="pricing" fallback={<Pricing />} />} />
@@ -231,6 +245,7 @@ const App = () => (
               {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
               <Route path="*" element={<NotFound />} />
             </Routes>
+            <div className="h-44 sm:h-32" aria-hidden="true" />
             <DataeelAiAssistant />
           </AuthProvider>
         </BrowserRouter>

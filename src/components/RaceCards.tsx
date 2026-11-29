@@ -46,13 +46,13 @@ export const RaceCards = () => {
           viewport={{ once: true }}
           className="text-center mb-12"
         >
-          <span className="badge-neon mb-4 inline-block">Today&apos;s RaceCards</span>
+          <span className="badge-neon mb-4 inline-block">RaceCard Availability</span>
           <h2 className="section-title mb-4">
-            Get Your <span className="text-neon">EEL RaceCards</span>
+            <span className="text-neon">EEL RaceCards</span> Are Currently Unavailable
           </h2>
           <p className="section-subtitle">
-            Pick a date to see which tracks have RaceCards available. Published cards for that day appear here as soon
-            as they are ready.
+            Due to an issue with our data supply, we are currently unable to offer RaceCards.
+            We are exploring alternative data sources and appreciate your patience.
           </p>
         </motion.div>
 
