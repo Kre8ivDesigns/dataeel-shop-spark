@@ -51,8 +51,7 @@ export const RaceCards = () => {
             <span className="text-neon">EEL RaceCards</span> Are Currently Unavailable
           </h2>
           <p className="section-subtitle">
-            Due to an issue with our data supply, we are currently unable to offer RaceCards.
-            We are exploring alternative data sources and appreciate your patience.
+            Due to a data issue we currently can not offer any RaceCards.
           </p>
         </motion.div>
 

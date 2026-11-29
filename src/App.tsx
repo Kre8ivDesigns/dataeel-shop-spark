@@ -132,11 +132,7 @@ const App = () => (
               <div className="mx-auto max-w-5xl text-sm leading-relaxed">
                 <p className="text-base font-extrabold uppercase tracking-wide text-white sm:text-lg">RaceCards are currently unavailable</p>
                 <p>
-                  Due to an issue with our data supply, we are currently unable to offer RaceCards.
-                  We are exploring alternative data sources. Thank you for your patience.{" "}
-                  <a href="/contact" className="font-bold text-white underline underline-offset-4 hover:text-red-100">
-                    Contact us with questions
-                  </a>.
+                  Due to a data issue we currently can not offer any RaceCards.
                 </p>
               </div>
             </aside>
