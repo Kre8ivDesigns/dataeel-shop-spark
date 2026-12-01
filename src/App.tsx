@@ -32,6 +32,7 @@ import { HomeSectionHashRedirect } from "./components/HomeSectionHashRedirect";
 import { DataeelAiAssistant } from "./components/DataeelAiAssistant";
 import { SiteAnalyticsTracker } from "./components/SiteAnalyticsTracker";
 import { EditablePage } from "./pages/EditablePage";
+import { SeoHead } from "./components/SeoHead";
 
 const AdminFinancials = lazy(() => import("./pages/AdminFinancials"));
 const AdminAnalytics = lazy(() => import("./pages/AdminAnalytics"));
@@ -121,6 +122,7 @@ const App = () => (
         <Sonner />
         <BrowserRouter>
           <ScrollToTop />
+          <SeoHead />
           <AuthProvider>
             <HomeSectionHashRedirect />
             <SiteAnalyticsTracker />
